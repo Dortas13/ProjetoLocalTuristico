@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #1a1a1a; /* fundo cinza-escuro externo */
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* ===== Container principal ===== */
+main, header, footer, p:last-of-type {
+  background: #fff;
+  max-width: 800px;
+  padding: 32px;
+  border-radius: 8px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h3 {
+  color: #e63946; /* vermelho destaque */
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+header p {
+  font-size: 16px;
+  color: #555;
+  margin-top: 16px;
+}
+
+/* ===== Seção de introdução ===== */
+#intro {
+  margin-bottom: 40px;
+}
+
+#intro h3 {
+  color: #e63946;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+#intro h1 {
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+#intro p {
+  color: #555;
+}
+
+/* ===== Pontos turísticos ===== */
+.ponto {
+  margin-bottom: 40px;
+}
+
+.ponto h1 {
+  font-size: 22px;
+  margin: 12px 0;
+}
+
+.ponto p {
+  color: #555;
+}
+
+.ponto ul {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.ponto ul li {
+  background-color: #f5f5f5;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-right: 6px;
+}
+
+/* ===== Texto final ===== */
+body > p:last-of-type {
+  margin: 24px 0;
+  background: #fff;
+  padding: 32px;
+  border-radius: 8px;
+  max-width: 800px;
+}
+
+/* ===== Rodapé ===== */
+footer {
+  text-align: center;
+  margin-top: 24px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  max-width: 800px;
+}
+
+footer img {
+  width: 16px;
+  vertical-align: middle;
+}
