@@ -6,117 +6,121 @@
 
 body {
   font-family: 'Inter', sans-serif;
-  background-color: #1a1a1a; /* fundo cinza-escuro externo */
+  background-color: #f5f5f5;
   color: #333;
   line-height: 1.6;
-  display: flex;
-  justify-content: center;
 }
 
-img {
-  max-width: 100%;
-  border-radius: 8px;
-}
-
-/* ===== Container principal ===== */
-main, header, footer, p:last-of-type {
+/* Conteúdo centralizado com largura fixa */
+#page, header, main, footer {
+  max-width: 1300px;
+  margin: auto;
+  padding: 80px;
   background: #fff;
-  max-width: 800px;
-  padding: 32px;
-  border-radius: 8px;
 }
 
+/* ===== Header ===== */
 header {
-  text-align: center;
-  margin-bottom: 24px;
+  text-align: left;
 }
 
 header h3 {
-  color: #e63946; /* vermelho destaque */
+  color: #e63946;
   font-size: 14px;
-  letter-spacing: 1px;
-  margin-bottom: 8px;
 }
 
 header h1 {
-  font-size: 32px;
+  font-size: 40px;
   margin-bottom: 16px;
 }
 
-header p {
-  font-size: 16px;
+header img {
+  display: block;
+  margin: auto;
+  border-radius: 30px;
+}
+
+header p.legenda {
+  text-align: center;
+  font-style: italic;
   color: #555;
-  margin-top: 16px;
-}
-
-/* ===== Seção de introdução ===== */
-#intro {
-  margin-bottom: 40px;
-}
-
-#intro h3 {
-  color: #e63946;
-  font-size: 14px;
-  margin-bottom: 8px;
+  margin-top: 6px;
 }
 
 #intro h1 {
-  font-size: 26px;
-  margin-bottom: 16px;
+  font-size: 40px; /* ajuste o valor como quiser */
 }
 
-#intro p {
-  color: #555;
+section h3 {
+  color: #e63946;
+  font-size: 20px;
 }
 
-/* ===== Pontos turísticos ===== */
-.ponto {
-  margin-bottom: 40px;
+/* ===== Sections ===== */
+section {
+  margin-bottom: 50px;
 }
 
-.ponto h1 {
-  font-size: 22px;
-  margin: 12px 0;
+section img {
+  display: block;
+  margin: auto;
+  border-radius: 30px;
 }
 
-.ponto p {
-  color: #555;
+section h1, section h2, section h3, section h4 {
+  text-align: left;
+  margin-top: 5px;
 }
 
-.ponto ul {
-  list-style: none;
+section p {
   margin-top: 8px;
+  color: #555;
 }
 
-.ponto ul li {
-  background-color: #f5f5f5;
-  display: inline-block;
-  padding: 4px 10px;
-  border-radius: 4px;
+/* Lista de tags "Bom para" */
+section ul {
+  list-style-type: disc; /* marcador padrão */
+  padding-left: 20px;
+  margin-top: 6px;
+}
+
+section ul li {
   font-size: 14px;
-  margin-right: 6px;
+  margin-bottom: 4px;
 }
 
-/* ===== Texto final ===== */
-body > p:last-of-type {
-  margin: 24px 0;
-  background: #fff;
-  padding: 32px;
-  border-radius: 8px;
-  max-width: 800px;
+/* bolinha sempre preta */
+section ul li::marker {
+  color: black;
 }
 
-/* ===== Rodapé ===== */
+/* cores fixas por categoria */
+.historia {
+  color: #0C51A7;
+  font-weight: bold;
+}
+
+.casais {
+  color: #591B98;
+  font-weight: bold;
+}
+
+.familias {
+  color: #E5245E;
+  font-weight: bold;
+}
+
+.orcamento {
+  color: #E95E10;
+  font-weight: bold;
+}
+/* ===== Footer ===== */
 footer {
   text-align: center;
-  margin-top: 24px;
-  background: #fff;
-  padding: 16px;
-  border-radius: 8px;
-  max-width: 800px;
+  margin-top: 40px;
 }
 
-footer img {
-  width: 16px;
-  vertical-align: middle;
+footer p {
+  margin-bottom: 10px;
+  color: #555;
 }
